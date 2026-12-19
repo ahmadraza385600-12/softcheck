@@ -15,3 +15,13 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project rules
+
+1. Only do the task I ask in the current message. Nothing extra.
+2. Never modify, rename, move or delete any file or code that was already completed and working, unless I clearly ask for that exact change.
+3. If a new task needs a change in existing code, stop and tell me which file and why, and wait for my approval before changing it.
+4. Before every task, briefly tell me which files you will create or edit.
+5. After every task, list the files you changed and confirm the project still runs without errors.
+6. If you find a bug or improvement outside the current task, only tell me about it. Do not fix it on your own.
+7. Do not install new packages without asking me first.

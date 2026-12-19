@@ -1,0 +1,234 @@
+[
+  {
+    "id": "sc-001",
+    "slug": "northstar-retail-pos",
+    "name": "Northstar Retail POS",
+    "shortDescription": "A cloud-connected point-of-sale for independent retail stores and boutiques.",
+    "category": "Retail",
+    "startingPrice": 49,
+    "freeTrial": true,
+    "worksOffline": true,
+    "platforms": ["Windows", "iOS", "Web"],
+    "features": [
+      "Barcode scanning and label printing",
+      "Real-time inventory tracking",
+      "Customer loyalty program",
+      "Gift cards and store credit",
+      "Sales and tax reporting"
+    ],
+    "pros": [
+      "Offline mode keeps checkout running during internet outages",
+      "Inventory stays synced across multiple store locations",
+      "Clean checkout flow is easy for new staff to learn"
+    ],
+    "cons": [
+      "Advanced reporting requires a higher pricing tier",
+      "Phone support is limited to business hours",
+      "Receipt printer and barcode scanner are sold separately"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "sc-002",
+    "slug": "bistro-ledger",
+    "name": "BistroLedger",
+    "shortDescription": "A restaurant POS for cafes, bistros, and full-service dining rooms.",
+    "category": "Restaurant",
+    "startingPrice": 79,
+    "freeTrial": true,
+    "worksOffline": true,
+    "platforms": ["Windows", "Android", "Web"],
+    "features": [
+      "Table and floor-plan management",
+      "Kitchen display system",
+      "Split bills and tip adjustment",
+      "Online ordering integration",
+      "Ingredient-level inventory"
+    ],
+    "pros": [
+      "Handles complex table layouts with ease",
+      "Kitchen tickets appear instantly on the expo screen",
+      "Tip pooling and payroll exports are built in"
+    ],
+    "cons": [
+      "Multi-room setups take several days to configure",
+      "Online ordering fees depend on the delivery provider",
+      "Hardware bundle is required for kitchen displays"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "sc-003",
+    "slug": "shopstack-mobile",
+    "name": "ShopStack Mobile",
+    "shortDescription": "A tablet-first POS for pop-up shops, market stalls, and mobile sellers.",
+    "category": "Mobile POS",
+    "startingPrice": 29,
+    "freeTrial": true,
+    "worksOffline": true,
+    "platforms": ["iOS", "Android"],
+    "features": [
+      "Tap-to-pay card acceptance",
+      "Offline payment queue",
+      "Digital receipts",
+      "Product catalog sync",
+      "Daily sales summaries"
+    ],
+    "pros": [
+      "Ready to take payments in minutes on a phone or tablet",
+      "Compact interface works well on small screens",
+      "Low monthly cost for solo sellers"
+    ],
+    "cons": [
+      "Catalog tools are limited for stores with hundreds of SKUs",
+      "No Windows desktop application",
+      "Detailed reports require exporting sales data"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": "sc-004",
+    "slug": "freshcart-pos",
+    "name": "FreshCart POS",
+    "shortDescription": "A checkout and inventory system for grocers, delis, and convenience stores.",
+    "category": "Grocery",
+    "startingPrice": 99,
+    "freeTrial": false,
+    "worksOffline": true,
+    "platforms": ["Windows", "Web"],
+    "features": [
+      "Scale and scanner integration",
+      "Weighted-item pricing",
+      "Perishable stock tracking",
+      "Supplier purchase orders",
+      "Shrinkage and waste reports"
+    ],
+    "pros": [
+      "Strong support for weighed and perishable goods",
+      "Purchase orders can be generated in a few clicks",
+      "Checkout stays available when the connection drops"
+    ],
+    "cons": [
+      "No mobile app for iOS or Android",
+      "Costs more than basic retail POS plans",
+      "Initial catalog setup takes considerable time"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "sc-005",
+    "slug": "salon-sage",
+    "name": "SalonSage",
+    "shortDescription": "An appointment and checkout tool for salons, barbershops, and day spas.",
+    "category": "Salon & Spa",
+    "startingPrice": 59,
+    "freeTrial": true,
+    "worksOffline": false,
+    "platforms": ["Web", "iOS", "Android"],
+    "features": [
+      "Online booking and reminders",
+      "Stylist commission tracking",
+      "Client notes and service history",
+      "Waitlist and resource scheduling",
+      "Retail product checkout"
+    ],
+    "pros": [
+      "Booking and checkout live in one place",
+      "Commission calculations are easy to understand",
+      "Clients can rebook directly from reminders"
+    ],
+    "cons": [
+      "Checkout requires an active internet connection",
+      "Supplier and purchase-order tools are limited",
+      "Additional locations cost extra each month"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": "sc-006",
+    "slug": "counterflow-cafe",
+    "name": "CounterFlow Cafe",
+    "shortDescription": "A fast counter-service POS for coffee shops, bakeries, and takeaway counters.",
+    "category": "Cafe & Quick Service",
+    "startingPrice": 39,
+    "freeTrial": true,
+    "worksOffline": true,
+    "platforms": ["Android", "iOS", "Web"],
+    "features": [
+      "Modifier and recipe pricing",
+      "Cup and size variants",
+      "Kitchen and bar order routing",
+      "Loyalty stamps and offers",
+      "End-of-day cash reconciliation"
+    ],
+    "pros": [
+      "Quick for staff to learn during busy counter shifts",
+      "Handles complex drink modifiers without workarounds",
+      "Affordable monthly price for small cafes"
+    ],
+    "cons": [
+      "Recipe costs need to be updated manually",
+      "Few accounting integrations are available",
+      "Gift card redemption is unavailable in offline mode"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": "sc-007",
+    "slug": "stock-harbor",
+    "name": "StockHarbor",
+    "shortDescription": "An inventory-led POS for wholesalers and shops with large catalogs.",
+    "category": "Wholesale & Inventory",
+    "startingPrice": 129,
+    "freeTrial": false,
+    "worksOffline": true,
+    "platforms": ["Windows", "Web"],
+    "features": [
+      "Multi-warehouse stock control",
+      "Tiered wholesale pricing",
+      "Purchase order receiving",
+      "Serial and lot tracking",
+      "B2B customer accounts"
+    ],
+    "pros": [
+      "Scales to large product catalogs and multiple warehouses",
+      "Handles wholesale and retail pricing in the same system",
+      "Detailed stock movement history aids audits"
+    ],
+    "cons": [
+      "Dense interface takes time for new staff to learn",
+      "Free trial is not offered",
+      "Mobile experience is limited to stock lookups"
+    ],
+    "rating": 3.9
+  },
+  {
+    "id": "sc-008",
+    "slug": "service-desk-pos",
+    "name": "ServiceDesk POS",
+    "shortDescription": "A ticket-based POS for repair shops, rental counters, and field service teams.",
+    "category": "Service & Repair",
+    "startingPrice": 69,
+    "freeTrial": false,
+    "worksOffline": false,
+    "platforms": ["iOS", "Android", "Web"],
+    "features": [
+      "Work-order and repair tickets",
+      "Deposit and balance payments",
+      "Technician assignments",
+      "Customer status updates",
+      "Parts and rental inventory"
+    ],
+    "pros": [
+      "Repair tickets and payments stay linked",
+      "Customers receive clear status notifications",
+      "Works well for technicians who travel to jobs"
+    ],
+    "cons": [
+      "Not designed for high-volume retail checkout",
+      "No Windows desktop application",
+      "Payments cannot be processed offline"
+    ],
+    "rating": 3.8
+  }
+]
